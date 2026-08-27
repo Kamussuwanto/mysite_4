@@ -1,7 +1,7 @@
-db.sqlite3
-staticfiles/
-mediafiles/
-__pycache__/
 *.pyc
-.env
+__pycache__
+mediafiles
+staticfiles
+db.sqlite3
 myenv
+.env
